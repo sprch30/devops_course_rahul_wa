@@ -7,3 +7,4 @@ git add README.md
  git push origin 
  git branch -a // to see which you are on currently
  git fetch //to fetch all the newly created branches from the ui
+git checkout branch_name
