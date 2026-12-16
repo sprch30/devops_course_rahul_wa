@@ -1,0 +1,4 @@
+i dont know what im doing
+1. git checkout main (Go to your local main)
+2. git pull (Download the latest files from GitHub to your local main first)
+3. git checkout -b my-new-branch (Create your branch after main is updated—now every file comes along automatically!)
